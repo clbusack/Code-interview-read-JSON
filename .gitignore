@@ -1,0 +1,10 @@
+# Windows PowerShell / Git Bash
+@'
+node_modules/
+.env
+coverage/
+dist/
+build/
+*.log
+.DS_Store
+'@ | Out-File -Encoding utf8 .gitignore

@@ -1,0 +1,54 @@
+[
+  {
+    "name": "Customer A",
+    "id": 1,
+    "email": "customer_a@example.com",
+    "orders": [
+      {
+        "orderId": 101,
+        "amount": 250.0,
+        "itemLines": [
+          {
+            "itemId": 1001,
+            "quantity": 2
+          },
+          {
+            "itemId": 1002,
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "orderId": 102,
+        "amount": 150.0,
+        "itemLines": [
+          {
+            "itemId": 1003,
+            "quantity": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Customer B",
+    "id": 2,
+    "email": "customer_b@example.com",
+    "orders": [
+      {
+        "orderId": 201,
+        "amount": 300.0,
+        "itemLines": [
+          {
+            "itemId": 1003,
+            "quantity": 1
+          },
+          {
+            "itemId": 2001,
+            "quantity": 2
+          }
+        ]
+      }
+    ]
+  }
+]
